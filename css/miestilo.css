@@ -1,0 +1,143 @@
+body {
+    background-color: beige;
+}
+
+.texto_centrado {
+    text-align: center !important;
+}
+
+#footer1 {
+    margin-top: 100px;
+    padding-top: 100px;
+    padding-bottom: 50px;
+    background-color: rgb(32, 30, 30);
+    color: white;
+}
+
+#footer2 {
+    padding-top: 10px;
+    padding-bottom: 50px;
+    background-color: rgb(32, 30, 30);
+    color: white;
+}
+
+.navbar_espaciado {
+    padding-top: 25px !important;
+    padding-bottom: 25px !important;
+    background-color: white;
+}
+
+.boton_rojo {
+    background-color: red !important;
+    color: white !important;
+    border-radius: 25px !important;
+}
+
+.navbar_textos {
+    text-decoration: none !important;
+    color: gray !important;
+}
+
+.texto_rojo {
+    color: red !important;
+}
+
+.texto_gris {
+    color: gray !important;
+}
+
+.texto_negro {
+    color: black !important;
+}
+
+#parte1 {
+    background-color: rgb(229, 229, 229);
+
+}
+
+#aboutus {
+    background-color: white;
+}
+
+.icono_padding {
+    padding-right: 10px;
+}
+
+.icono_footer {
+    font-size: 25px;
+}
+
+.redes_sociales {
+    font-size: 25px;
+    padding-right: 10px;
+}
+
+.caja_contacto1 {
+    background-color: rgb(236, 236, 236);
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.caja_contacto2 {
+    background-color: rgb(236, 236, 236);
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.icono_cajacontacto {
+    color: white;
+    background-color: red;
+    font-size: 25px;
+    border-radius: 100px;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.margenes1 {
+    margin-top: 20px !important;
+}
+
+.margenes2 {
+    margin-right: 10px !important;
+}
+
+#formss1 {
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    padding-bottom: 25px;
+}
+
+.amatic-sc-regular {
+    font-family: "Amatic SC", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.tamano_fuente{
+    font-size: 70px;
+}
+
+.tamano_fuente2{
+    font-size: 60px;
+}
+
+.amatic-sc-bold {
+    font-family: "Amatic SC", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.montserrat {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.montserrat_gordo {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+}
